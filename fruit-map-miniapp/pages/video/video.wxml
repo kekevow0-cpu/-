@@ -1,0 +1,28 @@
+<view class="page video-page">
+  <view class="header">
+    <view class="section-title">视频推广</view>
+    <view class="muted">用短视频让好产地被更多采购商看见</view>
+  </view>
+
+  <scroll-view class="category-scroll" scroll-x enable-flex>
+    <view class="category-list">
+      <view
+        wx:for="{{categories}}"
+        wx:key="*this"
+        class="category-item {{activeCategory === item ? 'active' : ''}}"
+        data-category="{{item}}"
+        bindtap="onCategoryTap"
+      >
+        {{item}}
+      </view>
+    </view>
+  </scroll-view>
+
+  <view class="video-list">
+    <view wx:for="{{filteredVideos}}" wx:key="id" class="video-item">
+      <video-card video="{{item}}" />
+    </view>
+  </view>
+
+  <button class="publish-fab" bindtap="onPublishTap">发布视频</button>
+</view>

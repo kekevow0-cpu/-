@@ -1,0 +1,21 @@
+<view class="page bind-page">
+  <view class="bind-card">
+    <view class="bind-title">绑定手机号</view>
+    <view class="bind-subtitle">手机号用于订单通知、询价沟通和供应商联系。授权后由后端完成解密与绑定。</view>
+
+    <view class="wechat-user" wx:if="{{pendingUser}}">
+      <view class="avatar"><text>{{pendingUser.avatarText}}</text></view>
+      <view>
+        <view class="nickname">{{pendingUser.nickname}}</view>
+        <view class="muted">微信登录成功，请完成手机号绑定</view>
+      </view>
+    </view>
+
+    <button class="primary-btn" loading="{{loading}}" disabled="{{loading}}" open-type="getPhoneNumber" bindgetphonenumber="onGetPhoneNumber">一键绑定微信手机号</button>
+
+    <view class="notice-card">
+      <view class="notice-title">真实登录说明</view>
+      <view class="notice-text">小程序前端只能获取微信登录 code 和手机号授权 code，openid、手机号和平台 token 必须由你的后端通过微信接口换取。</view>
+    </view>
+  </view>
+</view>

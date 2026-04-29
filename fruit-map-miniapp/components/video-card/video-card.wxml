@@ -1,0 +1,11 @@
+<view class="video-card">
+  <view class="cover" style="background: {{video.coverColor}};">
+    <view class="play">▶</view>
+    <text class="cover-text">{{video.fruit}}</text>
+  </view>
+  <view class="content">
+    <view class="title">{{video.title}}</view>
+    <view class="meta"><text>{{video.publisher}}</text><text>{{video.origin}}</text></view>
+    <view class="tags"><text class="tag">{{video.fruit}}</text><text class="stat">浏览 {{video.views}}</text><text class="stat">点赞 {{video.likes}}</text></view>
+  </view>
+</view>

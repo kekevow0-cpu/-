@@ -1,0 +1,120 @@
+.publish-page {
+  padding: 32rpx 24rpx 64rpx;
+  background: #fffaf7;
+}
+
+.tip {
+  margin-top: 12rpx;
+  color: #856452;
+  font-size: 26rpx;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.form-card {
+  margin-top: 26rpx;
+  padding: 28rpx;
+  background: #ffffff;
+  border: 1rpx solid rgba(255, 103, 31, 0.08);
+  border-radius: 8px;
+  box-shadow: 0 10rpx 24rpx rgba(32, 28, 24, 0.06);
+}
+
+.cover-uploader {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 320rpx;
+  margin-bottom: 28rpx;
+  color: #856452;
+  background: #fff8f4;
+  border: 2rpx dashed rgba(255, 103, 31, 0.16);
+  border-radius: 8px;
+}
+
+.upload-icon {
+  width: 72rpx;
+  height: 72rpx;
+  color: #ffffff;
+  font-size: 48rpx;
+  font-weight: 300;
+  line-height: 68rpx;
+  text-align: center;
+  background: linear-gradient(135deg, #ff8a5c, #ff5b3b);
+  border: none;
+  border-radius: 50%;
+}
+
+.upload-text {
+  margin-top: 16rpx;
+  font-size: 29rpx;
+  font-weight: 900;
+}
+
+.upload-desc {
+  margin-top: 12rpx;
+  color: #9a7764;
+  font-size: 24rpx;
+  font-weight: 600;
+}
+
+.field {
+  margin-top: 24rpx;
+}
+
+.label {
+  display: block;
+  margin-bottom: 12rpx;
+  color: #201f1c;
+  font-size: 28rpx;
+  font-weight: 900;
+}
+
+.input,
+.picker-value,
+.textarea {
+  width: 100%;
+  color: #201f1c;
+  font-size: 28rpx;
+  font-weight: 600;
+  background: #fffdfb;
+  border: 1rpx solid rgba(255, 103, 31, 0.1);
+  border-radius: 8px;
+}
+
+.input,
+.picker-value {
+  height: 88rpx;
+  padding: 0 22rpx;
+  line-height: 88rpx;
+}
+
+.textarea {
+  height: 184rpx;
+  padding: 22rpx;
+  line-height: 1.5;
+}
+
+.placeholder {
+  color: #b79582;
+}
+
+.submit-btn {
+  width: 100%;
+  height: 90rpx;
+  margin-top: 34rpx;
+  color: #ffffff;
+  font-size: 30rpx;
+  font-weight: 900;
+  line-height: 90rpx;
+  background: linear-gradient(135deg, #ff7138, #ff4b2b);
+  border: none;
+  box-shadow: 0 10rpx 22rpx rgba(255, 77, 24, 0.18);
+}
+
+.cover-preview {
+  width: 100%;
+  height: 100%;
+  border-radius: 8px;
+}

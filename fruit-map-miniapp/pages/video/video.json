@@ -1,0 +1,6 @@
+{
+  "navigationBarTitleText": "水果推广视频",
+  "usingComponents": {
+    "video-card": "/components/video-card/video-card"
+  }
+}

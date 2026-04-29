@@ -1,0 +1,27 @@
+<view wx:if="{{origin}}" class="origin-card">
+  <image wx:if="{{origin.image}}" class="origin-image" src="{{origin.image}}" mode="aspectFill" bindtap="onPreviewImage" />
+
+  <view class="card-header">
+    <view>
+      <view class="origin-name">{{origin.name}}</view>
+      <view class="origin-sub">{{origin.region}}</view>
+    </view>
+    <button class="close-btn" bindtap="onClose">×</button>
+  </view>
+
+  <view class="fruit-row">
+    <text class="fruit-tag">{{origin.fruit}}</text>
+    <text wx:if="{{origin.isCustom}}" class="custom-tag">用户新增</text>
+    <text class="status">{{origin.status}}</text>
+  </view>
+
+  <view class="info-grid">
+    <view class="info-item"><text class="label">当前产量</text><text class="value">{{origin.currentYield}}</text></view>
+    <view class="info-item"><text class="label">预计总产出</text><text class="value">{{origin.estimatedOutput}}</text></view>
+    <view class="info-item"><text class="label">预计价格</text><text class="value price">{{origin.estimatedPrice}}</text></view>
+    <view class="info-item"><text class="label">联系人</text><text class="value">{{origin.contactName}}</text></view>
+    <view class="info-item full"><text class="label">联系电话</text><text class="value">{{origin.phone}}</text></view>
+  </view>
+
+  <button class="detail-btn" bindtap="onViewDetail">查看详情</button>
+</view>

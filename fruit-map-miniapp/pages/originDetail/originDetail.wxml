@@ -1,0 +1,36 @@
+<view wx:if="{{origin}}" class="page detail-page">
+  <view class="map-wrap">
+    <map class="detail-map" latitude="{{origin.latitude}}" longitude="{{origin.longitude}}" scale="9" markers="{{markers}}"></map>
+    <button class="nav-btn" bindtap="onNavigate">导航到这里</button>
+  </view>
+
+  <view class="detail-card">
+    <image wx:if="{{origin.image}}" class="detail-image" src="{{origin.image}}" mode="aspectFill" bindtap="onPreviewImage" />
+    <view class="tag-row">
+      <view class="fruit-tag">{{origin.fruit}}</view>
+      <view wx:if="{{origin.isCustom}}" class="custom-note">用户新增产地</view>
+    </view>
+    <view class="detail-title">{{origin.name}}</view>
+    <view class="detail-region">{{origin.region}}</view>
+    <view class="description">{{origin.description}}</view>
+    <view class="info-list">
+      <view class="info-line"><text>当前生长状态</text><text>{{origin.status}}</text></view>
+      <view class="info-line"><text>当前产量</text><text>{{origin.currentYield}}</text></view>
+      <view class="info-line"><text>预计产出</text><text>{{origin.estimatedOutput}}</text></view>
+      <view class="info-line"><text>预计价格</text><text class="price">{{origin.estimatedPrice}}</text></view>
+      <view class="info-line"><text>联系方式</text><text>{{origin.contactName}} {{origin.phone}}</text></view>
+    </view>
+    <view class="detail-actions">
+      <button class="contact-btn" bindtap="onContactSupplier">联系供应商</button>
+      <button class="contact-btn" bindtap="onNavigate">打开导航</button>
+    </view>
+  </view>
+
+  <view class="video-section">
+    <view class="section-title">相关推广视频</view>
+    <view wx:if="{{relatedVideos.length}}" class="video-list">
+      <video-card wx:for="{{relatedVideos}}" wx:key="id" video="{{item}}" />
+    </view>
+    <view wx:else class="empty-video">暂无关联推广视频</view>
+  </view>
+</view>

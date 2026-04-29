@@ -1,0 +1,86 @@
+<view class="page profile-page">
+  <view wx:if="{{!hasAuth}}" class="login-panel">
+    <view class="login-title">登录鲜果来</view>
+    <view class="login-subtitle">使用微信账号登录，并通过微信授权绑定手机号</view>
+    <button class="login-now-btn" bindtap="onGoLogin">去登录</button>
+  </view>
+
+  <block wx:else>
+    <view wx:if="{{!hasRole}}" class="login-panel">
+      <view class="login-title">选择身份</view>
+      <view class="login-subtitle">请选择你在平台中的身份，后续可在我的页面随时切换</view>
+
+      <view class="role-list">
+        <view wx:for="{{roles}}" wx:key="key" class="role-card" data-role="{{item.key}}" bindtap="onLoginRoleTap">
+          <view>
+            <view class="role-name">{{item.name}}</view>
+            <view class="role-desc">{{item.desc}}</view>
+          </view>
+          <text class="role-arrow">&gt;</text>
+        </view>
+      </view>
+    </view>
+
+    <block wx:else>
+      <view class="user-card">
+        <view class="avatar"><text>{{user.avatarText}}</text></view>
+        <view class="user-info">
+          <view class="nickname">{{user.nickname}}</view>
+          <view class="phone">{{user.phone}}</view>
+          <button wx:if="{{!user.boundPhone}}" class="bind-phone-link" bindtap="onBindPhoneTap">绑定手机号</button>
+          <view class="address">当前身份：{{roleName}}</view>
+        </view>
+        <view class="user-actions">
+          <button class="logout-btn" bindtap="onLogoutTap">退出</button>
+          <picker mode="selector" range="{{roleNames}}" value="{{roleIndex}}" bindchange="onRolePickerChange">
+            <view class="role-picker">{{roleName}} ▾</view>
+          </picker>
+        </view>
+      </view>
+
+      <view class="stats">
+        <view class="stat-item"><text class="num">{{user.stats.favoriteCount}}</text><text>收藏</text></view>
+        <view class="stat-item"><text class="num">{{user.stats.publishCount}}</text><text>发布</text></view>
+        <view class="stat-item"><text class="num">{{user.stats.historyCount}}</text><text>浏览</text></view>
+      </view>
+
+      <view wx:if="{{showBuyer}}" class="buyer-section">
+        <view class="section-head">
+          <text class="section-name">购买工作台</text>
+          <text class="section-more" data-url="/pages/featureCenter/featureCenter?type=orders" bindtap="onMenuTap">全部订单 &gt;</text>
+        </view>
+        <view class="order-grid">
+          <view wx:for="{{buyerOrders}}" wx:key="name" class="order-item" data-url="{{item.url}}" bindtap="onMenuTap">
+            <text class="order-count">{{item.count}}</text>
+            <text>{{item.name}}</text>
+          </view>
+        </view>
+        <view class="menu-list buyer-menu">
+          <view wx:for="{{buyerMenus}}" wx:key="name" class="menu-item" data-url="{{item.url}}" bindtap="onMenuTap">
+            <view>
+              <view class="menu-name">{{item.name}}</view>
+              <view class="menu-desc">{{item.desc}}</view>
+            </view>
+            <text class="arrow">&gt;</text>
+          </view>
+        </view>
+      </view>
+
+      <view wx:if="{{showSupplier}}" class="supplier-section">
+        <view class="section-head">
+          <text class="section-name">供应工作台</text>
+          <text class="section-more">基地管理</text>
+        </view>
+        <view class="menu-list">
+          <view wx:for="{{supplierMenus}}" wx:key="name" class="menu-item {{item.highlight ? 'primary-menu' : ''}}" data-url="{{item.url}}" bindtap="onMenuTap">
+            <view>
+              <view class="menu-name">{{item.name}}</view>
+              <view class="menu-desc">{{item.desc}}</view>
+            </view>
+            <text class="arrow">&gt;</text>
+          </view>
+        </view>
+      </view>
+    </block>
+  </block>
+</view>

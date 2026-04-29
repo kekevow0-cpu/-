@@ -1,0 +1,446 @@
+{
+  "users": {
+    "wx_oNBQ23fMTDSkrktVcbDh25-Z45pU": {
+      "id": "wx_oNBQ23fMTDSkrktVcbDh25-Z45pU",
+      "openid": "oNBQ23fMTDSkrktVcbDh25-Z45pU",
+      "unionid": "",
+      "nickname": "微信用户",
+      "avatarUrl": "",
+      "phone": "15526260982",
+      "phoneMasked": "155****0982",
+      "boundPhone": true,
+      "role": "supplier",
+      "createdAt": "2026-04-16T19:50:31.858Z",
+      "sessionKey": "vCYiX5ZLowafBK4GyqHpNw==",
+      "updatedAt": "2026-04-28T06:50:37.146Z"
+    }
+  },
+  "sessions": {
+    "1c3234bc715b7c244251ccbc8cb0ff920e5db0d43865147212afb5d3f2c02129": {
+      "userId": "wx_oNBQ23fMTDSkrktVcbDh25-Z45pU",
+      "createdAt": "2026-04-16T19:50:31.859Z"
+    },
+    "715c05e442d5eba58bc019a5728ec5baee2de27fbdaf9329c975764c61dc9324": {
+      "userId": "wx_oNBQ23fMTDSkrktVcbDh25-Z45pU",
+      "createdAt": "2026-04-16T19:55:41.817Z"
+    },
+    "17e45e33fa41a6f03823cfa1bfc896e00a149fd9d99d8ab40366a5a09c5d6793": {
+      "userId": "wx_oNBQ23fMTDSkrktVcbDh25-Z45pU",
+      "createdAt": "2026-04-16T19:59:27.060Z"
+    },
+    "682e7b92554ffe894de4a093781126e6b23c7fba0e75297b9dcf649ead733932": {
+      "userId": "wx_oNBQ23fMTDSkrktVcbDh25-Z45pU",
+      "createdAt": "2026-04-17T08:11:01.079Z"
+    },
+    "4004124a6a5885a4dfe250fcfa4e1a3168b041e0307f28fb3544015567e8ecb2": {
+      "userId": "wx_oNBQ23fMTDSkrktVcbDh25-Z45pU",
+      "createdAt": "2026-04-17T08:11:08.369Z"
+    },
+    "0a0f24282a5b053e1c0f617175a93422077ad11f20eef918285bc0d7cf78ace6": {
+      "userId": "wx_oNBQ23fMTDSkrktVcbDh25-Z45pU",
+      "createdAt": "2026-04-17T08:11:12.766Z"
+    },
+    "64ed29fbddb84c35ac2da57a986ae836bbbd1be658ab1cc9cd908228baa15b7b": {
+      "userId": "wx_oNBQ23fMTDSkrktVcbDh25-Z45pU",
+      "createdAt": "2026-04-17T08:11:25.045Z"
+    },
+    "b89cc9962d6bb547079791374defc4e73d5faecd1882ef6ad6f0ebaa4e7b5dd6": {
+      "userId": "wx_oNBQ23fMTDSkrktVcbDh25-Z45pU",
+      "createdAt": "2026-04-17T08:16:12.236Z"
+    },
+    "5eacb26511ffc1d23042995ab6c206222d6001b021d11b1f24316695c53b2dfe": {
+      "userId": "wx_oNBQ23fMTDSkrktVcbDh25-Z45pU",
+      "createdAt": "2026-04-17T08:18:56.427Z"
+    },
+    "b32cb913812b4e026cb178591537108d51b159c05ee13003844097154f703b2e": {
+      "userId": "wx_oNBQ23fMTDSkrktVcbDh25-Z45pU",
+      "createdAt": "2026-04-17T10:32:42.697Z"
+    },
+    "4a1e2c6ffe77e7ad64a3db9b848e300aa5e5ef92d05ca62a074170d897d3813e": {
+      "userId": "wx_oNBQ23fMTDSkrktVcbDh25-Z45pU",
+      "createdAt": "2026-04-28T06:50:35.463Z"
+    }
+  },
+  "origins": [
+    {
+      "id": "o001",
+      "name": "烟台栖霞苹果示范园",
+      "fruit": "苹果",
+      "region": "山东省烟台市栖霞市",
+      "latitude": 37.3056,
+      "longitude": 120.8342,
+      "status": "膨果期，果面着色稳定",
+      "currentYield": "已采收 1.2 万斤",
+      "estimatedOutput": "预计总产出 18 万斤",
+      "estimatedPrice": "4.8-6.2 元/斤",
+      "contactName": "王海峰",
+      "phone": "138****5621",
+      "description": "丘陵果园昼夜温差明显，主推红富士和维纳斯黄金。",
+      "image": "/assets/origins/apple-yantai.png",
+      "videos": [
+        "v001",
+        "v006"
+      ]
+    },
+    {
+      "id": "o002",
+      "name": "赣南信丰脐橙基地",
+      "fruit": "柑橘",
+      "region": "江西省赣州市信丰县",
+      "latitude": 25.3869,
+      "longitude": 114.9229,
+      "status": "转色期，甜度持续提升",
+      "currentYield": "挂果约 9 万斤",
+      "estimatedOutput": "预计总产出 26 万斤",
+      "estimatedPrice": "3.9-5.5 元/斤",
+      "contactName": "刘敏",
+      "phone": "136****0842",
+      "description": "标准化水肥管理，适合社区团购和电商预售。",
+      "image": "/assets/origins/citrus-ganan.png",
+      "videos": [
+        "v002",
+        "v007"
+      ]
+    },
+    {
+      "id": "o003",
+      "name": "吐鲁番无核白葡萄园",
+      "fruit": "葡萄",
+      "region": "新疆维吾尔自治区吐鲁番市高昌区",
+      "latitude": 42.9423,
+      "longitude": 89.1859,
+      "status": "成熟采摘期，糖度高",
+      "currentYield": "日采收 8000 斤",
+      "estimatedOutput": "预计总产出 32 万斤",
+      "estimatedPrice": "6.8-9.5 元/斤",
+      "contactName": "阿不都热合曼",
+      "phone": "139****6720",
+      "description": "日照充足，果粒饱满，鲜食和制干渠道均可供应。",
+      "image": "/assets/origins/grape-turpan.png",
+      "videos": [
+        "v003"
+      ]
+    },
+    {
+      "id": "o004",
+      "name": "攀枝花凯特芒果基地",
+      "fruit": "热带水果",
+      "region": "四川省攀枝花市仁和区",
+      "latitude": 26.4972,
+      "longitude": 101.7381,
+      "status": "采收初期，分级入库",
+      "currentYield": "已入库 3.6 万斤",
+      "estimatedOutput": "预计总产出 21 万斤",
+      "estimatedPrice": "5.5-8.0 元/斤",
+      "contactName": "陈青",
+      "phone": "137****2918",
+      "description": "高海拔晚熟芒果，适合错峰上市。",
+      "image": "/assets/origins/mango-panzhihua.png",
+      "videos": [
+        "v004",
+        "v008"
+      ]
+    },
+    {
+      "id": "o005",
+      "name": "海南陵水金钻凤梨园",
+      "fruit": "热带水果",
+      "region": "海南省陵水黎族自治县",
+      "latitude": 18.5051,
+      "longitude": 110.0372,
+      "status": "分批成熟，果香浓郁",
+      "currentYield": "本周可供 2 万斤",
+      "estimatedOutput": "预计总产出 15 万斤",
+      "estimatedPrice": "4.2-6.0 元/斤",
+      "contactName": "林秋月",
+      "phone": "135****7801",
+      "description": "金钻凤梨甜酸平衡，支持礼盒装和整车发货。",
+      "image": "/assets/origins/pineapple-hainan.png",
+      "videos": [
+        "v005"
+      ]
+    },
+    {
+      "id": "o006",
+      "name": "陕西洛川苹果合作社",
+      "fruit": "苹果",
+      "region": "陕西省延安市洛川县",
+      "latitude": 35.7621,
+      "longitude": 109.4357,
+      "status": "套袋管理完成，等待增甜",
+      "currentYield": "预估挂果 24 万斤",
+      "estimatedOutput": "预计总产出 23 万斤",
+      "estimatedPrice": "4.5-6.8 元/斤",
+      "contactName": "赵志强",
+      "phone": "182****3376",
+      "description": "黄土高原优质产区，耐储运，适合礼盒电商。",
+      "image": "/assets/origins/apple-luochuan.png",
+      "videos": [
+        "v001"
+      ]
+    },
+    {
+      "id": "o007",
+      "name": "云南宾川阳光玫瑰基地",
+      "fruit": "葡萄",
+      "region": "云南省大理白族自治州宾川县",
+      "latitude": 25.8296,
+      "longitude": 100.5757,
+      "status": "疏果结束，进入膨果管理",
+      "currentYield": "挂果约 12 万斤",
+      "estimatedOutput": "预计总产出 19 万斤",
+      "estimatedPrice": "10.5-16.0 元/斤",
+      "contactName": "杨娜",
+      "phone": "158****4290",
+      "description": "设施栽培，串型规整，主打精品水果店渠道。",
+      "image": "/assets/origins/grape-binchuan.png",
+      "videos": [
+        "v003",
+        "v006"
+      ]
+    },
+    {
+      "id": "o008",
+      "name": "广西武鸣沃柑基地",
+      "fruit": "柑橘",
+      "region": "广西壮族自治区南宁市武鸣区",
+      "latitude": 23.1587,
+      "longitude": 108.2749,
+      "status": "成熟尾期，库存稳定",
+      "currentYield": "冷库现货 6 万斤",
+      "estimatedOutput": "预计总产出 30 万斤",
+      "estimatedPrice": "3.2-4.8 元/斤",
+      "contactName": "黄启明",
+      "phone": "151****6058",
+      "description": "果径均匀，汁水充足，可承接直播带货订单。",
+      "image": "/assets/origins/citrus-wuming.png",
+      "videos": [
+        "v002",
+        "v007"
+      ]
+    }
+  ],
+  "videos": [
+    {
+      "id": "v001",
+      "title": "洛川红富士果园直拍，脆甜多汁",
+      "publisher": "果园老赵",
+      "fruit": "苹果",
+      "origin": "陕西洛川",
+      "views": "2.6万",
+      "likes": 1832,
+      "coverColor": "#d94f3d"
+    },
+    {
+      "id": "v002",
+      "title": "赣南脐橙开园预售，现摘现发",
+      "publisher": "橙乡小刘",
+      "fruit": "柑橘",
+      "origin": "江西信丰",
+      "views": "1.9万",
+      "likes": 1240,
+      "coverColor": "#f28c28"
+    },
+    {
+      "id": "v003",
+      "title": "吐鲁番葡萄熟了，甜度现场测",
+      "publisher": "西域葡萄园",
+      "fruit": "葡萄",
+      "origin": "新疆吐鲁番",
+      "views": "3.4万",
+      "likes": 2981,
+      "coverColor": "#7a4fb3"
+    },
+    {
+      "id": "v004",
+      "title": "攀枝花凯特芒果分级装箱全过程",
+      "publisher": "攀西芒果姐",
+      "fruit": "热带水果",
+      "origin": "四川攀枝花",
+      "views": "1.1万",
+      "likes": 836,
+      "coverColor": "#e6b742"
+    },
+    {
+      "id": "v005",
+      "title": "海南金钻凤梨切开爆汁，基地实况",
+      "publisher": "海岛鲜果",
+      "fruit": "热带水果",
+      "origin": "海南陵水",
+      "views": "9200",
+      "likes": 711,
+      "coverColor": "#e9c53a"
+    },
+    {
+      "id": "v006",
+      "title": "阳光玫瑰棚内管理，精品果这样养成",
+      "publisher": "大理小杨",
+      "fruit": "葡萄",
+      "origin": "云南宾川",
+      "views": "1.5万",
+      "likes": 1088,
+      "coverColor": "#8fbf42"
+    },
+    {
+      "id": "v007",
+      "title": "广西沃柑尾货专场，直播间爆单准备",
+      "publisher": "武鸣果农黄哥",
+      "fruit": "柑橘",
+      "origin": "广西武鸣",
+      "views": "2.2万",
+      "likes": 1560,
+      "coverColor": "#f08a24"
+    },
+    {
+      "id": "v008",
+      "title": "晚熟芒果错峰上市，电商仓发货日记",
+      "publisher": "青姐果仓",
+      "fruit": "热带水果",
+      "origin": "四川攀枝花",
+      "views": "7600",
+      "likes": 602,
+      "coverColor": "#f0bf45"
+    }
+  ],
+  "conversations": [
+    {
+      "id": "m001",
+      "title": "赣南脐橙供应商",
+      "role": "supplier",
+      "avatarText": "橙",
+      "tag": "询价中",
+      "lastMessage": "您好，10 吨脐橙可以按周分批发货。",
+      "time": "09:42",
+      "unread": 2,
+      "origin": "赣南信丰脐橙基地",
+      "fruit": "柑橘",
+      "messages": [
+        {
+          "from": "other",
+          "text": "您好，看到您收藏了赣南脐橙基地，需要报价吗？",
+          "time": "09:20"
+        },
+        {
+          "from": "me",
+          "text": "想了解 10 吨采购价和发货周期。",
+          "time": "09:28"
+        },
+        {
+          "from": "other",
+          "text": "10 吨脐橙可以按周分批发货，价格 4.6 元/斤起。",
+          "time": "09:42"
+        }
+      ]
+    },
+    {
+      "id": "m002",
+      "title": "陕西洛川苹果合作社",
+      "role": "supplier",
+      "avatarText": "苹",
+      "tag": "待确认",
+      "lastMessage": "礼盒装规格已经发您，请确认。",
+      "time": "昨天",
+      "unread": 0,
+      "origin": "陕西洛川苹果合作社",
+      "fruit": "苹果",
+      "messages": [
+        {
+          "from": "other",
+          "text": "礼盒装规格已经发您，请确认。",
+          "time": "昨天"
+        },
+        {
+          "from": "me",
+          "text": "收到，我确认后回复。",
+          "time": "昨天"
+        }
+      ]
+    },
+    {
+      "id": "m003",
+      "title": "华东生鲜采购部",
+      "role": "buyer",
+      "avatarText": "采",
+      "tag": "采购意向",
+      "lastMessage": "我们想看一下阳光玫瑰的到仓价。",
+      "time": "周一",
+      "unread": 1,
+      "origin": "云南宾川阳光玫瑰基地",
+      "fruit": "葡萄",
+      "messages": [
+        {
+          "from": "other",
+          "text": "我们想看一下阳光玫瑰的到仓价。",
+          "time": "周一"
+        },
+        {
+          "from": "me",
+          "text": "可以，稍后给您发分级报价。",
+          "time": "周一"
+        }
+      ]
+    },
+    {
+      "id": "m004",
+      "title": "海南热带水果档口",
+      "role": "supplier",
+      "avatarText": "芒",
+      "tag": "样品沟通",
+      "lastMessage": "芒果样品明天寄出，单号随后同步。",
+      "time": "周日",
+      "unread": 0,
+      "origin": "海南三亚芒果种植园",
+      "fruit": "热带水果",
+      "messages": [
+        {
+          "from": "me",
+          "text": "麻烦寄一份样品到上海仓。",
+          "time": "周日"
+        },
+        {
+          "from": "other",
+          "text": "芒果样品明天寄出，单号随后同步。",
+          "time": "周日"
+        }
+      ]
+    }
+  ],
+  "orders": [
+    {
+      "id": "o001",
+      "title": "赣南信丰脐橙 10 吨",
+      "status": "待付款",
+      "amount": 92000,
+      "origin": "赣南信丰脐橙基地",
+      "createdAt": "2026-04-16T19:48:41.416Z"
+    },
+    {
+      "id": "o002",
+      "title": "洛川苹果礼盒 500 箱",
+      "status": "待发货",
+      "amount": 38500,
+      "origin": "陕西洛川苹果合作社",
+      "createdAt": "2026-04-16T19:48:41.417Z"
+    },
+    {
+      "id": "o003",
+      "title": "宾川阳光玫瑰 2 吨",
+      "status": "待收货",
+      "amount": 52800,
+      "origin": "云南宾川阳光玫瑰基地",
+      "createdAt": "2026-04-16T19:48:41.417Z"
+    }
+  ],
+  "favorites": [],
+  "profileFallback": {
+    "avatar": "",
+    "nickname": "鲜果采购客",
+    "phone": "138****2468",
+    "defaultAddress": "上海市浦东新区张江镇丰谷路 88 号",
+    "stats": {
+      "favoriteCount": 18,
+      "publishCount": 6,
+      "historyCount": 42
+    }
+  }
+}

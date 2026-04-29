@@ -1,0 +1,42 @@
+<view class="map-page">
+  <map
+    wx:if="{{showMap}}"
+    id="originMap"
+    class="origin-map"
+    latitude="{{latitude}}"
+    longitude="{{longitude}}"
+    scale="{{scale}}"
+    markers="{{markers}}"
+    show-location="{{false}}"
+    bindmarkertap="onMarkerTap"
+  ></map>
+
+  <view class="top-bar">
+    <view class="title">水果产地地图</view>
+    <view class="subtitle">点选地图标记，查看产地供给信息</view>
+
+    <scroll-view class="category-scroll" scroll-x enable-flex>
+      <view class="category-list">
+        <view
+          wx:for="{{categories}}"
+          wx:key="name"
+          class="category-item {{activeCategory === item.name ? 'active' : ''}}"
+          data-category="{{item.name}}"
+          bindtap="onCategoryTap"
+        >
+          <image class="category-icon" src="{{item.icon}}" mode="aspectFit" />
+          <text>{{item.name}}</text>
+        </view>
+      </view>
+    </scroll-view>
+  </view>
+
+  <view class="legend">
+    <text class="dot"></text>
+    <text>{{activeCategory === '全部' ? '已收录' : activeCategory}} {{filteredOrigins.length}} 个优质产地</text>
+  </view>
+
+  <view wx:if="{{selectedOrigin}}" class="card-panel">
+    <origin-card origin="{{selectedOrigin}}" bind:detail="onViewDetail" bind:close="onCloseCard" />
+  </view>
+</view>

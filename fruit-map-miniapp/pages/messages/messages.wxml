@@ -1,0 +1,39 @@
+<view class="page message-page">
+  <view class="message-head">
+    <view>
+      <view class="page-title">消息</view>
+      <view class="page-subtitle">采购方与供应方的沟通都在这里</view>
+    </view>
+    <view class="head-badge">生鲜交易</view>
+  </view>
+
+  <view class="filter-row">
+    <view wx:for="{{tabs}}" wx:key="key" class="filter-chip {{activeTab === item.key ? 'active' : ''}}" data-key="{{item.key}}" bindtap="onTabTap">
+      {{item.name}}
+    </view>
+  </view>
+
+  <view class="conversation-list">
+    <view wx:for="{{filteredConversations}}" wx:key="id" class="conversation-card" data-id="{{item.id}}" bindtap="onChatTap">
+      <view class="avatar">{{item.avatarText}}</view>
+      <view class="conversation-main">
+        <view class="conversation-top">
+          <view class="conversation-title">{{item.title}}</view>
+          <view class="time">{{item.time}}</view>
+        </view>
+        <view class="last-message">{{item.lastMessage}}</view>
+        <view class="meta-row">
+          <text class="tag">{{item.tag}}</text>
+          <text>{{item.fruit}}</text>
+          <text>{{item.origin}}</text>
+        </view>
+      </view>
+      <view wx:if="{{item.unread > 0}}" class="unread">{{item.unread}}</view>
+    </view>
+  </view>
+
+  <view wx:if="{{filteredConversations.length === 0}}" class="empty">
+    <view class="empty-title">暂无消息</view>
+    <view class="empty-desc">有询价、样品、报价沟通时会出现在这里</view>
+  </view>
+</view>

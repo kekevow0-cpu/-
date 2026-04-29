@@ -1,0 +1,24 @@
+<view class="page publish-page">
+  <view class="section-title">发布产地视频</view>
+  <view class="tip">上传真实产地画面，帮助采购商快速了解品质与供应节奏</view>
+  <view class="form-card">
+    <view class="cover-uploader" bindtap="onChooseCover">
+      <image wx:if="{{form.cover}}" class="cover-preview" src="{{form.cover}}" mode="aspectFill" />
+      <block wx:else>
+        <view class="upload-icon">＋</view>
+        <view class="upload-text">视频封面上传占位</view>
+        <view class="upload-desc">建议使用果园、分拣、装箱等真实画面</view>
+      </block>
+    </view>
+    <view class="field"><text class="label">视频标题</text><input class="input" value="{{form.title}}" data-field="title" bindinput="onInput" placeholder="例如：赣南脐橙开园预售" placeholder-class="placeholder" /></view>
+    <view class="field">
+      <text class="label">水果分类</text>
+      <picker mode="selector" range="{{categories}}" value="{{categoryIndex}}" bindchange="onCategoryChange">
+        <view class="picker-value">{{categories[categoryIndex]}}</view>
+      </picker>
+    </view>
+    <view class="field"><text class="label">产地</text><input class="input" value="{{form.origin}}" data-field="origin" bindinput="onInput" placeholder="请输入产地，例如：江西信丰" placeholder-class="placeholder" /></view>
+    <view class="field"><text class="label">简介</text><textarea class="textarea" maxlength="200" value="{{form.intro}}" data-field="intro" bindinput="onInput" placeholder="介绍水果品质、采摘时间、供应量、发货方式等" placeholder-class="placeholder" /></view>
+    <button class="submit-btn" bindtap="onSubmit">发布</button>
+  </view>
+</view>

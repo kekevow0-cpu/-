@@ -1,0 +1,84 @@
+<view class="page add-origin-page">
+  <view class="page-head">
+    <view class="section-title">新增水果产地</view>
+    <view class="tip">提交后会保存到本地，并立即在地图上显示对应水果图标。</view>
+  </view>
+
+  <view class="form-card">
+    <view class="image-uploader" bindtap="onChooseImage">
+      <image wx:if="{{form.image}}" class="upload-preview" src="{{form.image}}" mode="aspectFill" />
+      <view wx:else class="upload-empty">
+        <view class="upload-icon">+</view>
+        <view class="upload-title">添加基地图片</view>
+        <view class="upload-desc">点击选择果园、仓库或采摘现场图片</view>
+      </view>
+    </view>
+
+    <view class="field">
+      <text class="label">产地名称</text>
+      <input class="input" value="{{form.name}}" data-field="name" bindinput="onInput" placeholder="例如：临安山地桃园" placeholder-class="placeholder" />
+    </view>
+
+    <view class="field">
+      <text class="label">水果分类</text>
+      <picker mode="selector" range="{{fruits}}" value="{{fruitIndex}}" bindchange="onFruitChange">
+        <view class="picker-value">{{form.fruit}}</view>
+      </picker>
+    </view>
+
+    <view class="field">
+      <text class="label">地区</text>
+      <input class="input" value="{{form.region}}" data-field="region" bindinput="onInput" placeholder="例如：浙江省杭州市临安区" placeholder-class="placeholder" />
+    </view>
+
+    <button class="location-btn" bindtap="onChooseLocation">从地图选择坐标</button>
+
+    <view class="coord-row">
+      <view class="coord-field">
+        <text class="label">纬度</text>
+        <input class="input" value="{{form.latitude}}" data-field="latitude" bindinput="onInput" type="digit" placeholder="如 30.233" placeholder-class="placeholder" />
+      </view>
+      <view class="coord-field">
+        <text class="label">经度</text>
+        <input class="input" value="{{form.longitude}}" data-field="longitude" bindinput="onInput" type="digit" placeholder="如 120.153" placeholder-class="placeholder" />
+      </view>
+    </view>
+
+    <view class="field">
+      <text class="label">当前生长状态</text>
+      <input class="input" value="{{form.status}}" data-field="status" bindinput="onInput" placeholder="例如：成熟采摘期，糖度稳定" placeholder-class="placeholder" />
+    </view>
+
+    <view class="field">
+      <text class="label">当前产量情况</text>
+      <input class="input" value="{{form.currentYield}}" data-field="currentYield" bindinput="onInput" placeholder="例如：本周可供 2 万斤" placeholder-class="placeholder" />
+    </view>
+
+    <view class="field">
+      <text class="label">预计总产出</text>
+      <input class="input" value="{{form.estimatedOutput}}" data-field="estimatedOutput" bindinput="onInput" placeholder="例如：预计总产出 15 万斤" placeholder-class="placeholder" />
+    </view>
+
+    <view class="field">
+      <text class="label">预计价格</text>
+      <input class="input" value="{{form.estimatedPrice}}" data-field="estimatedPrice" bindinput="onInput" placeholder="例如：4.5-6.8 元/斤" placeholder-class="placeholder" />
+    </view>
+
+    <view class="field">
+      <text class="label">联系人</text>
+      <input class="input" value="{{form.contactName}}" data-field="contactName" bindinput="onInput" placeholder="请输入联系人姓名" placeholder-class="placeholder" />
+    </view>
+
+    <view class="field">
+      <text class="label">联系电话</text>
+      <input class="input" value="{{form.phone}}" data-field="phone" bindinput="onInput" type="number" placeholder="请输入联系电话" placeholder-class="placeholder" />
+    </view>
+
+    <view class="field">
+      <text class="label">补充介绍</text>
+      <textarea class="textarea" value="{{form.description}}" data-field="description" bindinput="onInput" maxlength="200" placeholder="可填写种植方式、发货能力、适合渠道等" placeholder-class="placeholder" />
+    </view>
+
+    <button class="submit-btn" bindtap="onSubmit">保存并显示到地图</button>
+  </view>
+</view>

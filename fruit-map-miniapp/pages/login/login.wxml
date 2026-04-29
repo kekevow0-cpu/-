@@ -1,0 +1,23 @@
+<view class="page login-page">
+  <view class="login-card">
+    <view class="login-title">欢迎登录鲜果来</view>
+    <view class="login-subtitle">使用微信账号登录，随后一键授权绑定手机号，用于订单、询价和供应沟通。</view>
+
+    <view class="wechat-panel">
+      <view class="wechat-icon">微</view>
+      <view>
+        <view class="panel-title">微信安全登录</view>
+        <view class="panel-desc">登录凭证将发送到业务后端换取平台登录态</view>
+      </view>
+    </view>
+
+    <button class="wechat-btn" loading="{{loading}}" disabled="{{loading}}" bindtap="onWechatLogin">微信登录并绑定手机号</button>
+
+    <checkbox-group bindchange="onAgreementChange">
+      <label class="agreement">
+        <checkbox value="agree" checked="{{agreed}}" />
+        <text>我已阅读并同意《用户服务协议》和《隐私政策》</text>
+      </label>
+    </checkbox-group>
+  </view>
+</view>

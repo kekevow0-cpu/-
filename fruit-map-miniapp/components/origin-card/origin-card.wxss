@@ -1,0 +1,134 @@
+.origin-card {
+  width: 100%;
+  padding: 28rpx;
+  background: #ffffff;
+  border: 1rpx solid rgba(255, 103, 31, 0.08);
+  border-radius: 8px;
+  box-shadow: 0 18rpx 42rpx rgba(32, 28, 24, 0.1);
+}
+
+.origin-image {
+  display: block;
+  width: 100%;
+  height: 220rpx;
+  margin-bottom: 22rpx;
+  background: #fff8f4;
+  border-radius: 8px;
+}
+
+.card-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20rpx;
+}
+
+.origin-name {
+  color: #1f211e;
+  font-size: 36rpx;
+  font-weight: 900;
+  line-height: 1.25;
+}
+
+.origin-sub {
+  margin-top: 8rpx;
+  color: #826756;
+  font-size: 25rpx;
+  font-weight: 700;
+}
+
+.close-btn {
+  width: 52rpx;
+  height: 52rpx;
+  color: #ff4d18;
+  font-size: 38rpx;
+  line-height: 48rpx;
+  background: #fff8f4;
+  border: 1rpx solid rgba(255, 103, 31, 0.12);
+}
+
+.fruit-row {
+  display: flex;
+  align-items: center;
+  gap: 14rpx;
+  margin-top: 20rpx;
+}
+
+.fruit-tag {
+  padding: 7rpx 15rpx;
+  color: #128543;
+  font-size: 24rpx;
+  font-weight: 800;
+  background: #edf9ef;
+  border: 1rpx solid #bfe8c7;
+  border-radius: 8px;
+}
+
+.custom-tag {
+  padding: 7rpx 12rpx;
+  color: #ff4d18;
+  font-size: 23rpx;
+  font-weight: 800;
+  background: #fff8f4;
+  border: 1rpx solid #ffe1d3;
+  border-radius: 8px;
+}
+
+.status {
+  flex: 1;
+  color: #4b4038;
+  font-size: 26rpx;
+  font-weight: 700;
+}
+
+.info-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16rpx;
+  margin-top: 22rpx;
+}
+
+.info-item {
+  flex: 1 1 45%;
+  min-height: 88rpx;
+  padding: 16rpx;
+  background: #fffdfb;
+  border: 1rpx solid #f4e6de;
+  border-radius: 8px;
+}
+
+.info-item.full {
+  flex-basis: 100%;
+}
+
+.label {
+  display: block;
+  color: #9a7764;
+  font-size: 23rpx;
+  font-weight: 700;
+}
+
+.value {
+  display: block;
+  margin-top: 8rpx;
+  color: #221f1c;
+  font-size: 27rpx;
+  font-weight: 800;
+}
+
+.price {
+  color: #ff4d18;
+}
+
+.detail-btn {
+  width: 100%;
+  height: 84rpx;
+  margin-top: 24rpx;
+  color: #ffffff;
+  font-size: 29rpx;
+  font-weight: 900;
+  line-height: 84rpx;
+  background: linear-gradient(135deg, #ff7138, #ff4b2b);
+  border: none;
+  box-shadow: 0 10rpx 22rpx rgba(255, 77, 24, 0.18);
+}

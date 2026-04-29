@@ -1,0 +1,6 @@
+{
+  "navigationBarTitleText": "产地详情",
+  "usingComponents": {
+    "video-card": "/components/video-card/video-card"
+  }
+}

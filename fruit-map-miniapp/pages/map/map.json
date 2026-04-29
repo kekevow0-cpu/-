@@ -1,0 +1,6 @@
+{
+  "navigationBarTitleText": "水果产地地图",
+  "usingComponents": {
+    "origin-card": "/components/origin-card/origin-card"
+  }
+}

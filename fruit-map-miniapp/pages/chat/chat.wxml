@@ -1,0 +1,27 @@
+<view class="page chat-page">
+  <view wx:if="{{conversation}}" class="deal-card">
+    <view>
+      <view class="deal-title">{{conversation.origin}}</view>
+      <view class="deal-meta">{{conversation.fruit}} · {{conversation.tag}}</view>
+    </view>
+    <view class="deal-status">沟通中</view>
+  </view>
+
+  <scroll-view class="chat-scroll" scroll-y="true" scroll-into-view="lastMessage">
+    <view wx:for="{{messages}}" wx:key="index" id="{{index === messages.length - 1 ? 'lastMessage' : ''}}" class="message-row {{item.from === 'me' ? 'mine' : 'theirs'}}">
+      <view class="message-bubble">
+        <view class="message-text">{{item.text}}</view>
+        <view class="message-time">{{item.time}}</view>
+      </view>
+    </view>
+  </scroll-view>
+
+  <view class="quick-row">
+    <view wx:for="{{quickTexts}}" wx:key="*this" class="quick-chip" data-text="{{item}}" bindtap="onQuickTap">{{item}}</view>
+  </view>
+
+  <view class="input-bar">
+    <input class="chat-input" value="{{inputValue}}" placeholder="输入报价、样品、发货等沟通内容" confirm-type="send" bindinput="onInput" bindconfirm="onSendTap" />
+    <button class="send-btn" bindtap="onSendTap">发送</button>
+  </view>
+</view>
